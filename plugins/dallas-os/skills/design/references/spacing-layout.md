@@ -22,3 +22,4 @@
 - Let slot items stretch to full width when the user chooses. (Items in a slot could not fill the slot width.)
 - Cap the width of long reading text and keep it centered, never full width. (Full-width text is too hard to read.)
 - Keep one consistent vertical rhythm between stacked sections. (Uneven vertical gaps make the layout look unfinished.)
+- Avoid drab layouts. Use layouts with strong visual interest and clear hierarchy. (Plain layouts looked dull and weak.)

@@ -14,3 +14,4 @@
 - Keep header labels short so they never truncate. For example, use "AI Assistant". (A long header label was cut off on screen.)
 - Name chart options in plain words a client would use, not chart jargon. (Plain words make the choice easy to make.)
 - Use the metric name as the chart title and show the timeframe inside the chart. (Short titles stay clear, and the timeframe is still obvious.)
+- Name client deliverables by what they are, such as Brand guidelines, not as a study or analysis. (A brand handed to a client is a delivery, not a study.)

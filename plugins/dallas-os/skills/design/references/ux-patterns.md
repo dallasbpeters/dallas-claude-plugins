@@ -61,3 +61,5 @@
 - Put secondary tools in one dropdown menu when a toolbar gets crowded. (A short toolbar leaves room to show the screenshot.)
 - Give auto layouts a group-select or layout-select toggle, so clicking one selects the layout rather than its nested items. (Clicking an auto layout selected its nested items, which blocked editing the layout itself.)
 - Give clients a viewer UI for each deliverable, with a download option, shared through a send link. (Clients need to view each item and download it without asking for the files.)
+- Make image libraries searchable by color and mood, not only by name. (A library of 1009 images could not be searched by color or mood.)
+- Make image libraries searchable by color and mood, not only by name. (A library of 1009 images could not be searched by color or mood.)

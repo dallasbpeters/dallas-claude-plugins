@@ -76,3 +76,4 @@
 - Frame screenshots in a browser mockup that looks like the real Safari window. (Dallas wants screenshots to look like a real browser page.)
 - Expose a component's image as an editable property, and let users pick any brand image, including SVGs. (Users need to swap images in components without editing the component itself.)
 - Give editor side panels sliders and dropdowns for controls, using a layout and component look that matches a reference editor. (Background creator controls need to be richer and easier to use.)
+- Style editable fields grey with a darker bottom border. (Editable fields need to look different from static text.)

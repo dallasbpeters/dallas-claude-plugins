@@ -63,3 +63,6 @@
 - Give clients a viewer UI for each deliverable, with a download option, shared through a send link. (Clients need to view each item and download it without asking for the files.)
 - Make image libraries searchable by color and mood, not only by name. (A library of 1009 images could not be searched by color or mood.)
 - Make image libraries searchable by color and mood, not only by name. (A library of 1009 images could not be searched by color or mood.)
+- Show edited fields in green once their value has changed. (Users can see which values they have changed.)
+- Pin editable table columns by default. (Editable columns stay in view while users work on them.)
+- Let users turn off column pinning in the columns dropdown menu. (Some users want pinning off, so they need a way to change it.)

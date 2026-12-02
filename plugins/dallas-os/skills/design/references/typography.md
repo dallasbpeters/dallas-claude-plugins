@@ -21,3 +21,4 @@
 - Match the user manual's text styles, line height, and heading weight to the brand kit. (The manual's line height and heading weight did not match the kit.)
 - Show headlines as thicker placeholder lines and body copy as thinner lines in graphic text. (Line weight shows the difference between headline and body, like real type.)
 - Give ad text the full font picker with a wide range of font choices. (Dallas wants more font variety than the ad tool offers now.)
+- Set a section title as bold body-size text followed by a colon, in line with its text, instead of using a heading. (The title and its text read as one flow of copy.)

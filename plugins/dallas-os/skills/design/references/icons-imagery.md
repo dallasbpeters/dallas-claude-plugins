@@ -14,3 +14,4 @@
 - Choose icons that match what the element actually does, not a generic stand-in. (A wrong table icon confused the review.)
 - Apply blur and other effects to SVG artwork with clipping masks instead of blur filters.
 - Offer dither and other texture effects for SVG artwork as an extra option.
+- Mark AI-generated findings with the kit's robot icon, and mark human-unedited findings with a different clear icon, using the same labels across the platform. (Users need to see at a glance where a finding came from.)

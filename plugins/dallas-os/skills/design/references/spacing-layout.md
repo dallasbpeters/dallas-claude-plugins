@@ -23,3 +23,4 @@
 - Cap the width of long reading text and keep it centered, never full width. (Full-width text is too hard to read.)
 - Keep one consistent vertical rhythm between stacked sections. (Uneven vertical gaps make the layout look unfinished.)
 - Avoid drab layouts. Use layouts with strong visual interest and clear hierarchy. (Plain layouts looked dull and weak.)
+- Give hero image cards a 3:4 portrait ratio, not 4:3. (A 4:3 ratio made the guide hero far too tall.)

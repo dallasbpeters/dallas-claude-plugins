@@ -18,3 +18,5 @@
 - Show the theme color swatches in the component kit. (The theme colors are visible at a glance.)
 - Pull default ad text styles from the brand context. (Ads should match the brand without manual setup.)
 - Build every site from components in the brand kit so they appear on every view. (Site pages were not showing the brand kit components they should use.)
+- Add one distinctive unifying element to each client site so it stands out from competitor sites. (The design looked like every other site in the same category.)
+- Choose imagery and 3D elements that suit the client's premium audience, and avoid heavy forms that look cheap. (A heavy 3D shape looked like a mountain slab, not a high-end home.)

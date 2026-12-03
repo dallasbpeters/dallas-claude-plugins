@@ -17,3 +17,4 @@
 - Do not load heavy animation on mobile devices. (Heavy animation is slow and drains battery on phones.)
 - Scale animated graphics with the viewport so they stay large and fit at any screen size. (A fixed-size animation looked small and broke on other screens.)
 - Do not end a brand video on a logo inside a box. (A grid box around the logo ending looked terrible. End on the full brand motion instead.)
+- Show a static image first, then fade in the shader, so no blank flash appears before it loads. (The hero image flashed before the shader was ready.)

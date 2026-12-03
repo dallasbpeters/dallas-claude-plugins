@@ -73,3 +73,6 @@
 - Show a stage's status as the final deliverable's X out of Y count, not as a Stage Complete label. (It shows real progress and removes a vague label.)
 - Show clients only the deliverable actions (social posts, design MD, and print), and hide internal actions from client views. (Clients should see only what they can use, not internal controls.)
 - Show page comments in a popover anchored to the page, not in a fixed comment box. (A fixed box clutters the page, while a popover keeps the comment near the content it refers to.)
+- Use dropdowns for fixed-choice inputs, such as rebate amounts, so users pick a value instead of typing one. (Users could not adjust fixed values like the rebate amount, and typed values could be wrong.)
+- Use the cards as the main calls to action in a hero, instead of adding extra hero buttons. (Extra hero buttons repeated the cards and added clutter.)
+- Do not show long email addresses in the interface; use a shorter label instead. (Email addresses are too long and make the layout crowded.)

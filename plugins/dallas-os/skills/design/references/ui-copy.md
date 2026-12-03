@@ -15,3 +15,4 @@
 - Name chart options in plain words a client would use, not chart jargon. (Plain words make the choice easy to make.)
 - Use the metric name as the chart title and show the timeframe inside the chart. (Short titles stay clear, and the timeframe is still obvious.)
 - Name client deliverables by what they are, such as Brand guidelines, not as a study or analysis. (A brand handed to a client is a delivery, not a study.)
+- Avoid unclear abbreviations in column labels. Add a space or use a clear short form, such as Ord/Qty. (A label like RESPRT read oddly and did not show what the column held.)

@@ -7,3 +7,5 @@
 - Use `aria-current`, `aria-expanded`, `role=status`, and real headings.
 - Modals trap focus, close on Escape, and return focus to the trigger.
 - Use pointer media queries to enlarge controls and touch targets when the pointer is coarse. (Touch screens need larger targets than mouse pointers.)
+- Auto-generate logo alt text as "Logo of [site title]", and let editors override it. (Logos on many sites had no alt text.)
+- Put an alt text field on every image in the CMS, and make sure editors can always reach it. (Editors could not find the alt text field on some images.)

@@ -16,3 +16,4 @@
 - Use a slopegraph to compare two points across categories, and a waterfall chart to show a start, changes, and an end. (Each chart type fits a specific comparison.)
 - Show in the table below a chart the same data columns that the chart shows. (A table that is missing columns does not match the chart above it.)
 - Bind chart colors to theme tokens so they switch when the theme changes. (Chart colors did not update when the theme changed.)
+- Remove any chart that does not answer a clear question for the user. (A line chart on the dashboard told the user nothing.)

@@ -76,3 +76,4 @@
 - Use dropdowns for fixed-choice inputs, such as rebate amounts, so users pick a value instead of typing one. (Users could not adjust fixed values like the rebate amount, and typed values could be wrong.)
 - Use the cards as the main calls to action in a hero, instead of adding extra hero buttons. (Extra hero buttons repeated the cards and added clutter.)
 - Do not show long email addresses in the interface; use a shorter label instead. (Email addresses are too long and make the layout crowded.)
+- Never truncate text that users need to copy. Show the full value, such as an access code, with a copy button. (On the registry site an access code was cut off, so users could not copy the full text.)

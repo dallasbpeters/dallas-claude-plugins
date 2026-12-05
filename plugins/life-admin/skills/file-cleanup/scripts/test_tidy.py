@@ -149,7 +149,7 @@ class ToHomeTest(unittest.TestCase):
 
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
-        self.home = Path(self.tmp.name)
+        self.home = Path(self.tmp.name).resolve()
         (self.home / "Pictures").mkdir()
         (self.home / "Pictures" / "photo.jpg").write_text("already here")
         self.root = self.home / "Downloads"

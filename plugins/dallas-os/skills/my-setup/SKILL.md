@@ -41,7 +41,8 @@ Almanac Desk is the one home for Dallas's notes and tasks, work and personal. It
 - Never pay, cancel, transfer or change anything, in cashflow, Stripe or any bank. Proposals and draft emails only.
 
 ## Email
-- **Proton** (dallas@dallaspeters.com) through the proton-mail plugin or connector; Bridge must be running. **Gmail** through the Gmail connector.
+- Which mail goes where: **work Gmail** (claude.ai Gmail connector) = RoleModel. **Personal Gmail** (`gmail-personal` MCP) = personal life. **Proton** (dallas@dallaspeters.com, proton-mail plugin; Bridge must be running) = business (freelance clients, proposals, invoices).
+- All three are connected. Do not ask Dallas to set one up. If a call fails, retry once, then name the error.
 - The **morning inbox sweep** is already a scheduled task; don't create another.
 - Drafts only. Never send, never permanently delete, unsubscribe only with a yes.
 

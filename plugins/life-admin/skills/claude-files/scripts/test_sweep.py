@@ -1,3 +1,4 @@
+import shutil
 """Tests for sweep.py. Run: python3 -m unittest discover -s <this folder>"""
 import json
 import os
@@ -88,8 +89,9 @@ class SweepTest(unittest.TestCase):
         repo = self.dev / "site"
         (repo / "Claude outputs").mkdir()
         (repo / "Claude outputs" / "shot.png").write_text("x")
+        # The fake .git from setUp isn't a real repo, and newer git won't re-init over it.
+        shutil.rmtree(repo / ".git")
         subprocess.run(["git", "init", "-q", str(repo)], check=True)
-        # The fake .git above isn't a real repo; re-init made it one.
         subprocess.run(["git", "-C", str(repo), "add", "Claude outputs"], check=True)
         found = [i["path"] for i in self.plan()["items"]]
         self.assertFalse(any(p.endswith("site/Claude outputs") for p in found))

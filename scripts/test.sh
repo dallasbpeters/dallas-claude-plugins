@@ -19,6 +19,9 @@ echo "→ file-cleanup and claude-files tests"
 python3 -m unittest discover -s plugins/life-admin/skills/file-cleanup/scripts -q
 python3 -m unittest discover -s plugins/life-admin/skills/claude-files/scripts -p "test_*.py" -q
 
+echo "→ design rules (inbox check, publish)"
+python3 -m unittest discover -s plugins/dallas-os/skills/design/scripts/tests -p "test_*.py" -q
+
 echo "→ proton-mail connector"
 reply=$( (printf '%s\n' \
   '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"test","version":"1"}}}' \

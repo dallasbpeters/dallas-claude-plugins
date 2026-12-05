@@ -47,3 +47,5 @@ When this skill loads without a command, because the work is design work, read [
 ## How the rules grow
 
 A Claude Code hook reads Dallas's sessions and finds new design decisions. They wait in his Almanac Desk inbox (`memory/notes/design-rules-inbox.md`). A check scores each one from 1 to 5 against the rules here: it drops feature requests for one app, vague rules, and duplicates, and marks the old rule a new one replaces. Each night, the rules he kept are added here by category, replaced rules are removed, each file is sorted best rule first, and the plugin is committed and pushed. Rules near the top of a file matter most. Do not edit the reference files by hand during a session. Use `/design add`.
+
+The scripts behind this live in [scripts/](scripts/): `capture.py` (SessionEnd hook), `design_rules_check.py` (the check, and `--audit` for existing rules), and `publish.py` (nightly, started by a SessionStart hook with `--if-due`). Setup and tests are in [scripts/README.md](scripts/README.md).

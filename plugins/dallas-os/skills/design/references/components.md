@@ -84,3 +84,4 @@
 - Remove raw color value readouts from color pickers when they add no value. (The readouts took up space and did not help the user choose colors.)
 - Use a much smaller badge instead of a round tag. (The round tag did not work visually; a small badge fits better.)
 - Put card action buttons, such as Apply and Regenerate, in the card footer. (Actions stay in the same place at the bottom of every card.)
+- Use a select control for fixed-choice fields, and make sibling fields the same width. (A row of mismatched fields looked terrible; fixed choices fit a select.)

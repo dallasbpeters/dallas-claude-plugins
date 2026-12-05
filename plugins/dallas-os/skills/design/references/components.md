@@ -9,9 +9,6 @@
 - Give table columns a minimum width and let the table scroll sideways. Keep the first column sticky.
 - Show status as a chip in its own table column.
 - Avoid decoration with no meaning (unexplained bars, lines above tabs, an eyebrow on every hero, grid overlays).
-- At tablet width, collapse a crowded row of header links into one dropdown. Links never wrap or stack.
-- Video players need a poster image, a CC button with captions off by default, and clear controls.
-- Make responsive navbars collapse item by item into a menu as space runs out.
 - Keep paired action buttons the same size and style. A toggle changes only its text and action.
 - Filled buttons have no border.
 - Standard button height is 44px.
@@ -22,38 +19,26 @@
 - In cards, make only the button the link, not the whole card.
 - Do not put a separate white box around form elements. Let them sit on the surface.
 - Tables inside cards get no extra rounded corners or double borders.
-- Show notices like "columns don't fit" as an alert above the table, not a separate card.
 - Fix modal backdrops to the viewport.
 - Build custom dropdowns when lists are long or need richer behavior. Native menus truncate.
 - Do not put icons inside inputs where they get in the way.
-- Use icon-only buttons on mobile when a label will not fit. Make search bars full width on small screens.
 - Color pickers use OKLCH, stay expanded, support gradients, and can be cleared.
-- Show a layout warning as an alert above the table, not as a card. (A notice about columns fits better as an alert over the data it describes.)
-- Keep undo toasts visible for at least 60 seconds and let users dismiss them. (Users need time to notice and undo an action.)
-- Show undo toasts in a dark style in the lower-right corner.
-- Remove small caption lines that sit above tab bars. (The extra line added clutter above the tabs.)
 - Style media entry buttons like video thumbnails. Use a linear gradient background, a play icon, and a short label such as "Play brief". (Dallas preferred this earlier thumbnail button over the plain video button.)
 - Place filters and search on the left of data grids and pagination on the right. (This is the layout Dallas wants for the events grid.)
 - Let navigation dropdown text use free space before it truncates. (The page title dropdown truncated on tablets even though the navbar had room.)
 - Use the small form-control size for checkboxes so their labels stay small. (Checkbox label text was too large next to the section content.)
 - Show a finding count with its severity as one chip. (Severity and count are read together, so one chip keeps them clear.)
-- Use icon-only buttons at tablet width when the labels do not fit. (Text buttons did not fit in the header at tablet size.)
 - Put save and delete actions in the footer of a menu.
 - Cap menus at 600px wide. (Wide menus feel heavy.)
-- Give select triggers and text inputs the same height. (Mismatched heights next to each other looked wrong.)
 - Make sibling cards in one row the same height, with the same content layout. (Cards at different heights with a small logo looked broken.)
 - Make repeated elements draw from one shared style definition, so each new copy needs no separate styling. (Each added element should not need to be styled by hand.)
 - Give cards a visible border or shadow so they stand out from the surface behind them. (Cards in the editor had no visible edge.)
-- Expose tab indicator color, indicator size, active and inactive text colors, and tab height as controls. (Users need control over how tabs look.)
-- Expose tab horizontal padding as a control. (Tab padding had no setting.)
 - Apply horizontal tab padding to the tab element itself, not to the tab bar. (Padding on the wrong element changed the layout unexpectedly.)
 - Give tables an outer border or shadow, without internal grid lines. (Tables needed a frame, but a full grid looked too heavy.)
-- Style select triggers and text inputs with the same tone, border, and corners, with no opacity change. (Selects looked faded and did not match inputs beside them.)
 - Build cards and panels with named slots that accept any mix of components. (Fixed card contents could not hold the layouts users needed.)
 - Hide a card's header when it has no text. (An empty header added a blank band to the card.)
 - Make glass banners match the hero glass cards, with a configurable background. (Banners above sections should reuse the same glass look as the hero.)
 - Highlight missing table cells with warning or danger background colors instead of a warning banner. (The problem is easier to find when the affected cells themselves are marked.)
-- Expose controls for every part of a panel, including its close button. (Users could not find controls for the panel close button.)
 - Show social previews without browser chrome, and put the size selector in a toolbar above the preview. (The preview should look like the real post, and controls belong in a toolbar.)
 - When an action has only one option, show it as a plain button, not a dropdown. (A dropdown with one item adds a click for no reason.)
 - Style a selected card with a neutral-plus-max background and a 4px neutral-plus-five box-shadow.
@@ -63,19 +48,12 @@
 - Give inputs a neutral surface color that is offset from the surface they sit on. (Inputs need to read as fields on the surface.)
 - Fill status badges solid instead of outlining them with a border.
 - Size chips and badges to their content, never full width. (Full-width badges looked wrong.)
-- Give text inside diagram shapes font and font-size controls. (Users need to style shape text themselves.)
-- Show elapsed time, skip back and skip forward buttons, a play button, and a fullscreen button on video players. (Users could not find the timer, skip buttons, play button, or fullscreen control.)
 - Keep video player controls light. Do not add a heavy black bar. (A black bar on the player looked obnoxious.)
 - Center a step card's icon over its title, with the title text below the icon. (A misaligned icon above the title looked broken.)
 - Give grouped buttons the same border style as single buttons. (Button group borders did not match the other buttons.)
-- Show each component in its own card in the component kit. (Each component stands out and is easy to compare.)
-- Give auto layout containers padding, background, border, and shadow controls. (Layout containers need their own surface styling.)
 - Keep text inside its container and let text fill the container width. (Text that hangs outside its box looks broken.)
-- Let text boxes hug their text by default. (A text box that stays wide leaves empty space around the words.)
 - Put the logo above the sign-in form and fill the side panel with the brand animation. (The form stays focused and the brand stays visible.)
 - Frame screenshots in a browser mockup that looks like the real Safari window. (Dallas wants screenshots to look like a real browser page.)
-- Expose a component's image as an editable property, and let users pick any brand image, including SVGs. (Users need to swap images in components without editing the component itself.)
-- Give editor side panels sliders and dropdowns for controls, using a layout and component look that matches a reference editor. (Background creator controls need to be richer and easier to use.)
 - Style editable fields grey with a darker bottom border. (Editable fields need to look different from static text.)
 - When a mobile menu opens, match the header background to the menu and remove the header's bottom radius so they join. (The open menu should look like one piece with the navbar.)
 - Make mobile dropdown menus scroll when their items are taller than the screen. (Long mobile menus cut off items the user cannot reach.)
@@ -85,3 +63,10 @@
 - Use a much smaller badge instead of a round tag. (The round tag did not work visually; a small badge fits better.)
 - Put card action buttons, such as Apply and Regenerate, in the card footer. (Actions stay in the same place at the bottom of every card.)
 - Use a select control for fixed-choice fields, and make sibling fields the same width. (A row of mismatched fields looked terrible; fixed choices fit a select.)
+- Show layout notices, such as "columns don't fit", as an alert above the table, not as a separate card.
+- Use icon-only buttons on mobile and tablet when labels do not fit, and make search bars full width on small screens.
+- Style select triggers and text inputs the same: same height, tone, border, and corners, with no opacity change.
+- Show undo toasts in a dark style in the lower-right corner, keep them visible for at least 60 seconds, and let users dismiss them.
+- Give video players a poster image, a play button, elapsed time, skip back and skip forward buttons, a fullscreen button, and a CC button with captions off by default.
+- Collapse header links into a menu one item at a time as space runs out, and never let links wrap or stack.
+- Limit a section's background color or image to that section so layers beneath it stay visible. (Section fills should not hide background layers that are meant to show through.)

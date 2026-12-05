@@ -5,10 +5,8 @@
 - Sketch ideas in a design canvas (Paper) before or alongside code.
 - Present AI-built prototypes as direction, not final design or final code. Set stakeholder expectations.
 - Use the existing design system component first (accordion, form, modal, button, text field, layout). Override it lightly before you write custom CSS.
-- Style with the project's design system classes and naming (for example Optics BEM). No one-off classes.
 - Write styles as named BEM classes, with modifiers nested under their block. Do not stack utility classes in markup.
 - Write CSS with native nesting, no `:is()`, one stylesheet per component, and tokens only. No inline styles.
-- Consolidate CSS. No new stylesheet per feature. Merge duplicate rules. Do not invent extra classes or leave code comments. Run a make-it-right pass to cut code you do not need.
 - Make a change on the default variant when you can, not across many call sites. Prefer CSS-only changes.
 - When you port a prototype to production, drop its variable and class names. Use only design system classes and tokens.
 - Change only what was asked. Never restyle neighboring components. Do not commit UI changes until Dallas has reviewed them.
@@ -17,11 +15,7 @@
 - Keep a site map of every view and a checklist of what is not done yet (brand, leave-behinds, export).
 - Write PR descriptions as a short summary of the change's theme. No code and no test details.
 - Check the project's font sizes and font setup before building any new component. (So each new component is set up the same way.)
-- Consolidate shared styles into existing stylesheets instead of adding a new stylesheet for each feature. (Each new feature adding its own SCSS file causes overlap, duplicate CSS, and a growing stylesheet count.)
-- Standardize CSS class names across the app instead of letting each feature invent overly specific names. (Duplicate and overly specific names make styles hard to find and reuse.)
 - Add new features and tips to the docs page in the same change as the UI. (Docs must match the shipped product, so the docs update should ship with the feature.)
-- Expose design guidance as a slash command that takes a topic parameter, such as /design icons. (Dallas wants the design skill to work like Impeccable, with a command and parameters after it.)
-- Run UX audits as Linear project templates, not as a checklist built into the app. (Linear already tracks the audit flow and pipeline, so the app does not need to duplicate it.)
 - Use theme tokens or scale values in class names, not arbitrary bracketed values like rounded-[...] or max-w-[calc(...)]. (Arbitrary values bypass the design tokens and create off-system sizes.)
 - Inline theme values into generated utilities instead of using var() references.
 - Sync component styles tuned in a review back to the brand kit, and allow new variants of a component. (Review and kit styles drift apart unless changes flow back to the kit.)
@@ -29,3 +23,5 @@
 - Build animated sequences as reusable Framer Motion components in the design system. (One shared component keeps motion consistent and easy to reuse across screens.)
 - Gather layout inspiration from strong reference images before designing. (Strong references give better layout direction.)
 - Design layout options on a canvas, then save the good ones to Studio as reusable templates. (Saved templates let good layouts be reused.)
+- Consolidate CSS into existing stylesheets instead of adding a new one per feature. Merge duplicate rules, do not invent extra classes, leave no code comments, and run a make-it-right pass to cut code you do not need.
+- Style with the project's design system classes and naming (for example Optics BEM), and reuse standard class names across the app. Do not add one-off or overly specific classes.

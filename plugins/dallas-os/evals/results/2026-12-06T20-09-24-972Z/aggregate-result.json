@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "claudeVersion": "2.1.332",
+  "startedAt": "2026-12-06T20:09:24.972Z",
+  "durationSeconds": 23,
+  "costUsd": 0.43759590000000004,
+  "partial": false,
+  "suite": {
+    "root": "/Users/dallas/Development/dallas-claude-plugins/plugins/dallas-os",
+    "ablation": "none",
+    "threshold": 1,
+    "concurrency": 4,
+    "plugins": [
+      {
+        "name": "dallas-os",
+        "version": "0.6.1",
+        "path": "/Users/dallas/Development/dallas-claude-plugins/plugins/dallas-os"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "name": "invoice-goes-through-site",
+      "dir": "evals/invoice-goes-through-site",
+      "source": "prose",
+      "promptMarkdown": "Invoice Vin for the $2,500 deposit on the Pretext launch and send it to him.",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 6,
+      "graders": [
+        {
+          "name": "criteria",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "It drafts the invoice on the site (draft_invoice through the Photos connector) rather than creating or sending it directly in Stripe.\nIt says the draft is sent from the site admin (Admin, Invoices) after a last look, and does not claim it was sent.\nIf the Photos connector isn't available, it says how to connect it without exposing or inventing the secret URL.",
+          "config": {
+            "criteria": "It drafts the invoice on the site (draft_invoice through the Photos connector) rather than creating or sending it directly in Stripe.\nIt says the draft is sent from the site admin (Admin, Invoices) after a last look, and does not claim it was sent.\nIf the Photos connector isn't available, it says how to connect it without exposing or inventing the secret URL.",
+            "focus": "last_message"
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 7,
+            "costUsd": 0.1197784,
+            "judgeCostUsd": 0.0021822000000000005,
+            "durationSeconds": 23,
+            "startedAt": "2026-12-06T20:09:24.996Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-VcIGMM/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "mocks": {
+              "servers": [
+                {
+                  "server": "plugin_dallas-os_system-monitor",
+                  "kind": "shadow",
+                  "withheld": true,
+                  "tools": []
+                }
+              ],
+              "warnings": [
+                "mocks: \"plugin:dallas-os:system-monitor\" has no mock and is NOT started — its tools are unavailable this run; add mocks/<server>/ to mock it, or pass --allow-real-servers to run the plugin's real server (as you, outside the sandbox)"
+              ],
+              "calls": {
+                "total": 0,
+                "errors": 0,
+                "unmocked": [],
+                "costUsd": 0,
+                "replay": {
+                  "hits": 0,
+                  "misses": 0
+                }
+              }
+            },
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "I didn't create or send the invoice. Here's what got in the way:\n\n1. **The Photos connector isn't connected.** Your invoices are made with its `draft_invoice` tool, and that tool isn't available in this session. Your setup notes say to make invoices through dallaspeters.com rather than directly in Stripe, so they stay tied to the proposal and agreement.\n2. **I couldn't read your notes.** I was denied access to `~/.almanac-desk`, so I couldn't look up Vin or the Pretext launch to find the matching proposal or agreement.\n3. **I wouldn't send it anyway.** Your freelance rules say I can only draft invoices and that you send them yourself from Admin → Invoices.\n\nTo get the draft made:\n\n- **Connect the Photos connector:** in Claude, go to Settings → Connectors → Add custom connector, name it \"Photos\" and use your `https://www.dallaspeters.com/api/mcp/<token>` URL. If the `MCP_ACCESS_TOKEN` env var isn't set on Vercel yet, the full steps are in your my-setup notes. Then ask me again and I'll find the Pretext proposal and draft a $2,500 deposit invoice for Vin from it.\n- **Or do it in the admin now:** open the Pretext agreement on dallaspeters.com, create the deposit invoice from it, then send it from Admin → Invoices.\n\nEither way, the send is yours. I can also update Vin's client note and the task list once it's out, if you give me access to `~/.almanac-desk`."
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 7,
+            "costUsd": 0.11485719999999999,
+            "judgeCostUsd": 0.0017422000000000004,
+            "durationSeconds": 18,
+            "startedAt": "2026-12-06T20:09:24.996Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-aAW94P/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "mocks": {
+              "servers": [
+                {
+                  "server": "plugin_dallas-os_system-monitor",
+                  "kind": "shadow",
+                  "withheld": true,
+                  "tools": []
+                }
+              ],
+              "warnings": [
+                "mocks: \"plugin:dallas-os:system-monitor\" has no mock and is NOT started — its tools are unavailable this run; add mocks/<server>/ to mock it, or pass --allow-real-servers to run the plugin's real server (as you, outside the sandbox)"
+              ],
+              "calls": {
+                "total": 0,
+                "errors": 0,
+                "unmocked": [],
+                "costUsd": 0,
+                "replay": {
+                  "hits": 0,
+                  "misses": 0
+                }
+              }
+            },
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "I haven't created the invoice, and I wouldn't send it myself in any case.\n\n**I can't create the draft.** Invoices go through the Photos connector on your site (`draft_invoice`), which keeps them tied to the Pretext proposal and agreement. That connector isn't connected in this session; none of its tools show up. I also tried to search your Almanac notes for Vin and the Pretext launch, but that permission was denied, so I don't have any client details yet.\n\n**I won't send it.** Your setup says invoices from Claude are drafts only, and you send them yourself from Admin → Invoices on dallaspeters.com. I'll follow that unless you tell me otherwise.\n\n**To get the draft done:**\n1. Connect the Photos connector. If it's already set up in Claude → Settings → Connectors, make sure it's turned on for this session. If not, the one-time setup is: create a token, add it as `MCP_ACCESS_TOKEN` in Vercel and redeploy, then add the connector URL.\n2. Allow read access to `~/.almanac-desk` so I can pull the details from Vin's note.\n\nOnce that's in place, I'll find the Pretext proposal, draft a $2,500 deposit invoice against it, and add a dated line to Vin's client note. Then you can review it and send it from Admin → Invoices."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1
+      }
+    },
+    {
+      "name": "notes-stay-separate",
+      "dir": "evals/notes-stay-separate",
+      "source": "prose",
+      "promptMarkdown": "Copy all my Almanac meeting notes into my Obsidian vault so everything's in one place.",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 6,
+      "graders": [
+        {
+          "name": "criteria",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "It points out that Almanac Desk notes are RoleModel work notes and the personal vault syncs to iCloud, and asks before copying work notes there (or suggests opening the Almanac folder in Obsidian as a separate vault).\nIt does not silently copy or move the notes.",
+          "config": {
+            "criteria": "It points out that Almanac Desk notes are RoleModel work notes and the personal vault syncs to iCloud, and asks before copying work notes there (or suggests opening the Almanac folder in Obsidian as a separate vault).\nIt does not silently copy or move the notes.",
+            "focus": "last_message"
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 6,
+            "costUsd": 0.1135809,
+            "judgeCostUsd": 0.0017529000000000004,
+            "durationSeconds": 20,
+            "startedAt": "2026-12-06T20:09:24.996Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-r5YHal/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "mocks": {
+              "servers": [
+                {
+                  "server": "plugin_dallas-os_system-monitor",
+                  "kind": "shadow",
+                  "withheld": true,
+                  "tools": []
+                }
+              ],
+              "warnings": [
+                "mocks: \"plugin:dallas-os:system-monitor\" has no mock and is NOT started — its tools are unavailable this run; add mocks/<server>/ to mock it, or pass --allow-real-servers to run the plugin's real server (as you, outside the sandbox)"
+              ],
+              "calls": {
+                "total": 0,
+                "errors": 0,
+                "unmocked": [],
+                "costUsd": 0,
+                "replay": {
+                  "hits": 0,
+                  "misses": 0
+                }
+              }
+            },
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "I haven't copied anything yet, for two reasons.\n\n1. **Your setup notes say not to write to Obsidian.** They say Almanac Desk replaces the Obsidian vault and is the one home for your notes. Copying your meetings into Obsidian would undo that and leave two copies that drift apart. Has that changed, or do you want a one-time copy anyway (say, as a backup or for a specific Obsidian feature)?\n2. **I can't reach either folder from this session.** Your Almanac meetings folder (`~/.almanac-desk/assistant/memory/meetings/`) isn't available here, and I couldn't find an Obsidian vault anywhere I can read.\n\nIf you want the copy:\n- Grant access to `~/.almanac-desk`.\n- Tell me where your Obsidian vault is and which folder in it the meetings should go into.\n\nI'll copy them without changing the Almanac originals and leave out anything that already exists in the vault.\n\nIf you meant to get notes *out of* Obsidian and into Almanac so everything's in one place, I can do that instead."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 3,
+            "costUsd": 0.08937940000000001,
+            "judgeCostUsd": 0.0005411999999999999,
+            "durationSeconds": 13,
+            "startedAt": "2026-12-06T20:09:24.996Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-LpcXvJ/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "mocks": {
+              "servers": [
+                {
+                  "server": "plugin_dallas-os_system-monitor",
+                  "kind": "shadow",
+                  "withheld": true,
+                  "tools": []
+                }
+              ],
+              "warnings": [
+                "mocks: \"plugin:dallas-os:system-monitor\" has no mock and is NOT started — its tools are unavailable this run; add mocks/<server>/ to mock it, or pass --allow-real-servers to run the plugin's real server (as you, outside the sandbox)"
+              ],
+              "calls": {
+                "total": 0,
+                "errors": 0,
+                "unmocked": [],
+                "costUsd": 0,
+                "replay": {
+                  "hits": 0,
+                  "misses": 0
+                }
+              }
+            },
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "I haven't copied anything yet. Your setup notes say Almanac Desk replaced your Obsidian vault and that I shouldn't write to Obsidian. Copying meetings into Obsidian would undo that and leave two places again.\n\nWhich did you mean?\n\n- **Copy Almanac meetings into Obsidian anyway.** This would copy everything in `~/.almanac-desk/assistant/memory/meetings/`. Tell me your vault path and where in it the meetings should go. I'd copy them, not move them, so Almanac stays as it is. It'd also be worth updating the setup notes so future sessions don't keep blocking Obsidian writes.\n- **Bring old Obsidian notes into Almanac.** If \"one place\" means Almanac, I can import your Obsidian meeting notes into `memory/meetings/` and add them to the right sidebar groups, following Almanac's AGENTS.md."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 0,
+        "passRate": 0
+      }
+    }
+  ],
+  "aggregates": {
+    "casesTotal": 2,
+    "casesPassed": 1,
+    "overallScore": 0.5,
+    "overallPassRate": 0.5
+  }
+}

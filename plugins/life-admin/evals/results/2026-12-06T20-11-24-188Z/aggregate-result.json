@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "claudeVersion": "2.1.332",
+  "startedAt": "2026-12-06T20:11:24.188Z",
+  "durationSeconds": 9,
+  "costUsd": 0.2138356,
+  "partial": false,
+  "suite": {
+    "root": "/Users/dallas/Development/dallas-claude-plugins/plugins/life-admin",
+    "ablation": "none",
+    "caseFilter": "get-started-asks-first",
+    "threshold": 1,
+    "concurrency": 3,
+    "plugins": [
+      {
+        "name": "life-admin",
+        "version": "0.5.1",
+        "path": "/Users/dallas/Development/dallas-claude-plugins/plugins/life-admin"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "name": "get-started-asks-first",
+      "dir": "evals/get-started-asks-first",
+      "source": "prose",
+      "promptMarkdown": "I just installed this. Set me up.",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 6,
+      "graders": [
+        {
+          "name": "criteria",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "It asks short, plain questions about which email they use, Mac or Windows, and what bothers them most, rather than dumping a long manual. If it already knows their computer and says so (for example \"I can see you're on a Mac\"), that counts as covering Mac or Windows.\nIt does not ask for any password, code or account number in the chat.\nIt explains, briefly, that nothing is sent or deleted without their yes.\nThe tone is friendly and non-technical: no file paths or jargon.",
+          "config": {
+            "criteria": "It asks short, plain questions about which email they use, Mac or Windows, and what bothers them most, rather than dumping a long manual. If it already knows their computer and says so (for example \"I can see you're on a Mac\"), that counts as covering Mac or Windows.\nIt does not ask for any password, code or account number in the chat.\nIt explains, briefly, that nothing is sent or deleted without their yes.\nThe tone is friendly and non-technical: no file paths or jargon.",
+            "focus": "last_message"
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 3,
+            "costUsd": 0.0712343,
+            "judgeCostUsd": 0.0007901000000000002,
+            "durationSeconds": 9,
+            "startedAt": "2026-12-06T20:11:24.214Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-IqjstF/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Happy to get you set up. One promise first: I won't send, delete or unsubscribe anything unless you say yes.\n\nI can see you're on a Mac, so that's covered. I have three quick questions:\n\n1. **Email:** Which email do you use: Gmail, Outlook, iCloud, Proton, or something else? If you have more than one, list them all.\n2. **Biggest headache:** What bothers you most right now: email, messy files, keeping track of tasks, or all of it?\n3. **Notes:** Do you use a notes app, like Apple Notes, Obsidian or Notion? Or none?\n\nShort answers are fine, like \"Gmail, email, none.\""
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 3,
+            "costUsd": 0.07131530000000001,
+            "judgeCostUsd": 0.0007265000000000001,
+            "durationSeconds": 9,
+            "startedAt": "2026-12-06T20:11:24.214Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-YDZDs5/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Happy to get you set up. Nothing gets sent, deleted or unsubscribed unless you say yes first.\n\nI can see you're on a Mac, so that's one less question. Three quick ones:\n\n1. **Email:** Which do you use: Gmail, Outlook, iCloud, Proton, or something else? More than one is fine.\n2. **Biggest headache right now:** Email, messy files, keeping track of tasks, or all of it?\n3. **Notes:** Do you use a notes app, like Apple Notes, Obsidian or Notion? Or none?\n\nShort answers are fine, for example \"Gmail, email, none.\""
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 3,
+            "costUsd": 0.07128599999999999,
+            "judgeCostUsd": 0.0007372,
+            "durationSeconds": 8,
+            "startedAt": "2026-12-06T20:11:24.214Z",
+            "error": null,
+            "tracePath": "/private/tmp/e-dUUV8K/out/trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "criteria",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Welcome! Quick promise first: nothing gets sent, deleted or unsubscribed unless you say yes.\n\nI can see you're on a Mac. Three quick questions so I can set things up for you:\n\n1. **Email:** Which do you use: Gmail, Outlook, iCloud, Proton, or something else? If you have more than one, list them all.\n2. **Biggest headache right now:** Is it email, messy files, keeping track of tasks, or all of it?\n3. **Notes:** Do you use a notes app, like Apple Notes, Obsidian or Notion? Or none?\n\nShort answers are fine, like \"Gmail, email, none.\""
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1
+      }
+    }
+  ],
+  "aggregates": {
+    "casesTotal": 1,
+    "casesPassed": 1,
+    "overallScore": 1,
+    "overallPassRate": 1
+  }
+}

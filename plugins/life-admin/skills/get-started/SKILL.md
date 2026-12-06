@@ -12,7 +12,7 @@ Open with one reassuring line: nothing gets sent, deleted or unsubscribed withou
 ## 1. Ask (one question at a time, or AskUserQuestion with all four)
 
 1. **Email:** Gmail, Outlook, iCloud, Proton, or something else? More than one?
-2. **Computer:** Mac or Windows?
+2. **Computer:** Mac or Windows? If you can already tell, say which one you see instead of asking.
 3. **Biggest headache right now:** email, messy files, keeping track of tasks, or all of it?
 4. **Notes:** do they use a notes app (Apple Notes, Obsidian, Notion, none)?
 

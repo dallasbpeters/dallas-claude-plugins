@@ -11,7 +11,7 @@
       "name": "life-admin",
       "source": "./plugins/life-admin",
       "description": "Inbox zero, safe file cleanup, a second brain in Almanac Desk (or plain markdown), a weekly reset, a guided setup, a money review (subscriptions, past-due bills, what to cancel), and one home for Claude's files with a monthly sweep. Works with whatever email, calendar, folders and finance connector you connect.",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "category": "productivity"
     },
     {
@@ -25,7 +25,7 @@
       "name": "dallas-os",
       "source": "./plugins/dallas-os",
       "description": "Dallas's personal wiring (Almanac Desk notes and tasks, mail, dallaspeters.com, Stripe, bank accounts via cashflow), his design rules skill, updated nightly from his Claude sessions, and a system monitor that cleans up leftover dev processes and unused git worktrees.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "category": "productivity"
     }
   ]

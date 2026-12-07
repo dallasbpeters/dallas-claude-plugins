@@ -11,6 +11,7 @@
 - Favor off-white backgrounds with subtle solid grid lines (not dots) for boards and canvases.
 - Use one shared style source for the brand kit and previews, so colors and shadows always match. (Colors and shadows drifted between the brand kit and the review preview.)
 - Build every site from components in the brand kit so they appear on every view. (Site pages were not showing the brand kit components they should use.)
+- Update existing logo assets in place instead of creating new copies. (Copies scatter and drift out of sync.)
 - Add subtle brand marks in places like sheet corners or the bottom of a sidebar.
 - Go-to marketing site direction: dark nav, subtle grid lines, small logo.
 - List every component in the brand guide. (The brand guide should show the full component set.)

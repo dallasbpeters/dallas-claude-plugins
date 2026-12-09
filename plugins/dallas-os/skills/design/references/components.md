@@ -70,3 +70,4 @@
 - Give video players a poster image, a play button, elapsed time, skip back and skip forward buttons, a fullscreen button, and a CC button with captions off by default.
 - Collapse header links into a menu one item at a time as space runs out, and never let links wrap or stack.
 - Limit a section's background color or image to that section so layers beneath it stay visible. (Section fills should not hide background layers that are meant to show through.)
+- Give small cards the same color treatment as large cards, scaled down. (Small cards looked flat next to large ones.)

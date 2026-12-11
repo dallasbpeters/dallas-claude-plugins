@@ -27,6 +27,13 @@
       "description": "Dallas's personal wiring (Almanac Desk notes and tasks, mail, dallaspeters.com, Stripe, bank accounts via cashflow), his design rules skill, updated nightly from his Claude sessions, and a system monitor that cleans up leftover dev processes and unused git worktrees.",
       "version": "0.6.5",
       "category": "productivity"
+    },
+    {
+      "name": "almanac-desk",
+      "source": "./plugins/almanac-desk",
+      "description": "Dallas's Almanac Desk tasks and notes in any Claude app, including Claude Duet: today's Highlight, My Tasks, Inbox, Waiting On, and notes. Adds, finishes, and moves tasks and adds to notes through Almanac Desk on his Mac.",
+      "version": "0.1.0",
+      "category": "productivity"
     }
   ]
 }

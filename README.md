@@ -9,6 +9,7 @@ Plugins that help Claude with personal admin. Nothing here sends email, deletes 
 | **life-admin** | anyone | Inbox zero, safe file cleanup, a second brain in Almanac Desk (or plain markdown), a weekly reset, and a guided "set me up". |
 | **proton-mail** | Proton Mail users on a Mac | Lets Claude work in a Proton inbox through Proton Mail Bridge. Drafts only; never sends or permanently deletes. |
 | **dallas-os** | Dallas only | Points the above at Dallas's Almanac Desk notes and tasks, mail, dallaspeters.com and Stripe. |
+| **almanac-desk** | Dallas only | His Almanac Desk tasks and notes in any Claude app (Claude Duet, claude.ai, Claude Code), through a connector on his canvas sharing service. |
 
 **New here? Start with [SETUP.md](SETUP.md).**
 

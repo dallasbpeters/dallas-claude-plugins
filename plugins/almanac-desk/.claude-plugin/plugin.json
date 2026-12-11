@@ -1,0 +1,17 @@
+{
+  "name": "almanac-desk",
+  "version": "0.1.0",
+  "description": "Dallas's Almanac Desk tasks and notes in any Claude app (Claude Duet, claude.ai, Claude Code): today's Highlight, My Tasks, Inbox, Waiting On, and notes. Add, finish, and move tasks, and add to notes. Changes happen on his Mac through Almanac Desk.",
+  "author": {
+    "name": "Dallas Peters"
+  },
+  "keywords": ["almanac-desk", "tasks", "notes", "gtd"],
+  "mcpServers": {
+    "almanac-desk": {
+      "type": "http",
+      "url": "https://dallas-canvas.vercel.app/mcp"
+    }
+  },
+  "icon": "./logo.png",
+  "homepage": "https://github.com/dallasbpeters/dallas-claude-plugins"
+}

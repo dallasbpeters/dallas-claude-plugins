@@ -14,6 +14,7 @@
 - Use the kit's primary and secondary colors for borders and graphic accents, not off-kit colors. (An off-kit orange broke the brand palette.)
 - Make paper and sheet surfaces slightly off-white, with no box shadow. (Pure white and drop shadows looked harsh and fake.)
 - Give each app section its own color and carry it into table header rows, the navbar top bar, and its report views. (One color per section makes it clear which area of the app the user is in.)
+- Change the Save button background color when a form has unsaved changes. (Users must see a pending change before they lose it.)
 - Rotate the diverging scale's hue to color groups of chart elements. (Gives each group a distinct color from one scale.)
 - Use a darker shade of the section color for editable table columns and a lighter tint for read-only columns. (Editable cells should stand out from read-only cells within the same table.)
 - Match the sidebar background to the page background color. (The sidebar should blend into the section color scheme.)

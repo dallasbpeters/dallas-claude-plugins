@@ -25,3 +25,4 @@
 - Design layout options on a canvas, then save the good ones to Studio as reusable templates. (Saved templates let good layouts be reused.)
 - Consolidate CSS into existing stylesheets instead of adding a new one per feature. Merge duplicate rules, do not invent extra classes, leave no code comments, and run a make-it-right pass to cut code you do not need.
 - Style with the project's design system classes and naming (for example Optics BEM), and reuse standard class names across the app. Do not add one-off or overly specific classes.
+- Choose a design canvas tool that supports reusable components before you start a project. (Paper has no components, so it was hard to use.)

@@ -79,3 +79,4 @@
 - Never truncate text that users need to copy. Show the full value, such as an access code, with a copy button. (On the registry site an access code was cut off, so users could not copy the full text.)
 - Open image pickers as a near full-screen modal. (Image choice needs room to browse many images.)
 - Make a picker open the full designer for that value, not a short list. (Shader choice needs the full designer to be useful.)
+- Confirm each access change with a question that names the person, access level, and target. (A vague question can hide a wrong target.)

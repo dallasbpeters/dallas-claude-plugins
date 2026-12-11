@@ -1,5 +1,7 @@
 # Components
 
+- Mark the selected list row with a full, bright background, not only a thin left bar. (Users must see which item they edit, so they do not change the wrong one.)
+- Use the design system's dropdown component for every dropdown, not a native select. (A native select looks and acts differently from the app's other dropdowns.)
 - Use one border radius on all buttons. No pill buttons. Keep card radii modest.
 - Use at most 3 button styles in an app, and keep all button styling in one stylesheet.
 - Use icon-only button groups for secondary tool actions (filter, columns, expand, export) when space is tight.
@@ -20,7 +22,6 @@
 - Do not put a separate white box around form elements. Let them sit on the surface.
 - Tables inside cards get no extra rounded corners or double borders.
 - Fix modal backdrops to the viewport.
-- Build custom dropdowns when lists are long or need richer behavior. Native menus truncate.
 - Do not put icons inside inputs where they get in the way.
 - Color pickers use OKLCH, stay expanded, support gradients, and can be cleared.
 - Style media entry buttons like video thumbnails. Use a linear gradient background, a play icon, and a short label such as "Play brief". (Dallas preferred this earlier thumbnail button over the plain video button.)
@@ -71,3 +72,4 @@
 - Collapse header links into a menu one item at a time as space runs out, and never let links wrap or stack.
 - Limit a section's background color or image to that section so layers beneath it stay visible. (Section fills should not hide background layers that are meant to show through.)
 - Give small cards the same color treatment as large cards, scaled down. (Small cards looked flat next to large ones.)
+- Color the avatar in a selected row to match the row's highlight. (The avatar repeats the selection, so the link between the row and the avatar is clear.)

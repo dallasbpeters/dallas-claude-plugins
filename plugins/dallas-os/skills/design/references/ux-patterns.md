@@ -80,3 +80,6 @@
 - Open image pickers as a near full-screen modal. (Image choice needs room to browse many images.)
 - Make a picker open the full designer for that value, not a short list. (Shader choice needs the full designer to be useful.)
 - Confirm each access change with a question that names the person, access level, and target. (A vague question can hide a wrong target.)
+- Remove a control when existing navigation already does the same action. (Duplicate controls add clutter.)
+- Keep the navigation and header visible in task flows instead of going full screen. (Keeping context stops users from losing their place.)
+- Vary landing page section layouts instead of repeating one template. (Repeated section patterns make a page feel monotonous.)

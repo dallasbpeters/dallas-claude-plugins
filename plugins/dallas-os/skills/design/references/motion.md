@@ -12,5 +12,6 @@
 - Animate video text with fluid, engaging motion, not a static white box behind each line. (A plain box behind the text each frame felt flat and not engaging.)
 - Play intro animations once and hold the final frame on screen. (Repeating the animation felt cheap, and the finished state should stay visible.)
 - Build animated entries in small groups that grow gradually, with uneven timing between steps, so they feel organic instead of flooded or evenly orchestrated.
+- Do not add a bounce to entrance animations. (Bounce on scroll-in looked wrong.)
 - Animate chart width changes with a transition instead of an abrupt jump. (Abrupt resizing is jarring.)
 - Use square boxes, not circles, as the shapes in motion graphics. (Boxes fit the document and grid theme. Circles felt off.)

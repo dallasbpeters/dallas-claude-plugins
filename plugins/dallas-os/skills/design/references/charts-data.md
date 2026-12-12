@@ -13,4 +13,5 @@
 - Order bar categories so the comparison the audience needs is easiest to make. (Bar spacing groups bars, so category order changes how they read.)
 - Use a slopegraph to compare two points across categories, and a waterfall chart to show a start, changes, and an end. (Each chart type fits a specific comparison.)
 - Show in the table below a chart the same data columns that the chart shows. (A table that is missing columns does not match the chart above it.)
+- Show change from the previous value with an up or down arrow icon, not text. (A small icon reads faster than a word and sits beside the figure.)
 - Use a variety of chart types in data views. (A varied set of charts gives a clearer picture of the data.)

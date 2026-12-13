@@ -16,6 +16,7 @@
 - Give each app section its own color and carry it into table header rows, the navbar top bar, and its report views. (One color per section makes it clear which area of the app the user is in.)
 - Change the Save button background color when a form has unsaved changes. (Users must see a pending change before they lose it.)
 - Show brand kit color variables as options in every color picker. (Users pick brand colors without typing values.)
+- Show stage progress in a column with a color progression across its boxes. (Color steps let people read progress at a glance.)
 - Rotate the diverging scale's hue to color groups of chart elements. (Gives each group a distinct color from one scale.)
 - Use a darker shade of the section color for editable table columns and a lighter tint for read-only columns. (Editable cells should stand out from read-only cells within the same table.)
 - Match the sidebar background to the page background color. (The sidebar should blend into the section color scheme.)

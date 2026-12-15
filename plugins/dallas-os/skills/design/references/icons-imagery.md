@@ -11,3 +11,4 @@
 - Pull every logo and mark from one assets source, using real client logos from Brandfetch, and provide separate light and dark variants so no white logo sits on a light background.
 - Choose icons that match what the element or state actually means or does, such as a battery icon for level states, not a generic stand-in.
 - Size icons to fit their context so no icon looks oversized. (Oversized icons look out of place and break visual balance.)
+- Use an icon, not a text character, to show a UI element. (A character used in place of an icon looks off and does not scale or recolor like an icon.)

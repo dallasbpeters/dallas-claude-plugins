@@ -84,3 +84,4 @@
 - Keep the navigation and header visible in task flows instead of going full screen. (Keeping context stops users from losing their place.)
 - Vary landing page section layouts instead of repeating one template. (Repeated section patterns make a page feel monotonous.)
 - Show text that users may copy as plain text, not inside a table. (Copyable text in a table cell is hard to select.)
+- Put per-group settings in an accordion at the top of the card, not in a modal. (Extends the on-page editing rule to grouped settings.)

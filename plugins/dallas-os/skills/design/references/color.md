@@ -17,6 +17,8 @@
 - Change the Save button background color when a form has unsaved changes. (Users must see a pending change before they lose it.)
 - Show brand kit color variables as options in every color picker. (Users pick brand colors without typing values.)
 - Show stage progress in a column with a color progression across its boxes. (Color steps let people read progress at a glance.)
+- Give each feature one color, and use it for the feature's icon and related UI. (A fixed color per feature helps users tell features apart at a glance.)
+- Define feature colors as design system tokens that switch for dark mode. (Tokens keep feature colors the same across the app and its themes.)
 - Rotate the diverging scale's hue to color groups of chart elements. (Gives each group a distinct color from one scale.)
 - Use a darker shade of the section color for editable table columns and a lighter tint for read-only columns. (Editable cells should stand out from read-only cells within the same table.)
 - Match the sidebar background to the page background color. (The sidebar should blend into the section color scheme.)

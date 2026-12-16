@@ -72,4 +72,5 @@
 - Collapse header links into a menu one item at a time as space runs out, and never let links wrap or stack.
 - Limit a section's background color or image to that section so layers beneath it stay visible. (Section fills should not hide background layers that are meant to show through.)
 - Give small cards the same color treatment as large cards, scaled down. (Small cards looked flat next to large ones.)
+- Use clickable rows with a check icon for settings lists, not checkboxes. (Rows with a check icon look cleaner and are easier to click.)
 - Color the avatar in a selected row to match the row's highlight. (The avatar repeats the selection, so the link between the row and the avatar is clear.)

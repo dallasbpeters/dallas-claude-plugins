@@ -5,4 +5,5 @@
 - Use `aria-current`, `aria-expanded`, `role=status`, and real headings.
 - Modals trap focus, close on Escape, and return focus to the trigger.
 - Make touch targets at least 44px, and enlarge controls with an @media (pointer: coarse) query instead of guessing from screen width.
+- Give every icon-only control a hover tooltip that names its action. (Users cannot tell what an unlabeled icon does without a tooltip.)
 - Give every image alt text, with an editable alt text field that editors can always reach; auto-generate logo alt text as "Logo of [site title]" and let editors override it.

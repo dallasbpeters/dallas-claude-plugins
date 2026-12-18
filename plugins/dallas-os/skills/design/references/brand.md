@@ -5,6 +5,7 @@
 - Show the logo once per view, at a modest size.
 - Give each site one distinctive, ownable visual element so it stands out from other sites in its field.
 - Match tone, music, and imagery to the real audience, and avoid heavy or cheap-looking forms for a premium audience.
+- Use the brand's project fonts in every designer tool, including document and letterhead designers. (Output from any tool must match the brand fonts.)
 - Give brand graphics like grids a meaning. No pure decoration.
 - Add depth and contrast to flat designs (for example dark headers), but keep the data the focus.
 - When a client product should feel like its own brand, do not make it look like RoleModel. Try other UI fonts.

@@ -85,3 +85,4 @@
 - Vary landing page section layouts instead of repeating one template. (Repeated section patterns make a page feel monotonous.)
 - Show text that users may copy as plain text, not inside a table. (Copyable text in a table cell is hard to select.)
 - Put per-group settings in an accordion at the top of the card, not in a modal. (Extends the on-page editing rule to grouped settings.)
+- Expand a clicked table row in place to show its details, instead of switching views with tabs. (The user keeps their place in the list while they read the details.)

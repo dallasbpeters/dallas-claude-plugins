@@ -7,6 +7,7 @@
 - Give related chart data the same color across every chart. (Matching colors help readers link related data.)
 - Use the sequential scale for ordered values and the diverging scale for values that split around a midpoint.
 - When users can change a background, set text and border colors from that background with `contrast-color()` or similar, never a fixed color.
+- Make every section and dialog switch correctly between light and dark theme, including text colors. (Sections and dialogs must follow the theme.)
 - Put grouped sections on a neutral step token, not a custom background. (Sections need a calm surface that matches the rest of the design system.)
 - Use the chart palette's third color for positive values. (Positive values should read the same way everywhere.)
 - Make embedded widgets inherit the host site's primary colors. (The widget should look like part of the site it sits on.)

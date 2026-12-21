@@ -14,4 +14,5 @@
 - Use a slopegraph to compare two points across categories, and a waterfall chart to show a start, changes, and an end. (Each chart type fits a specific comparison.)
 - Show in the table below a chart the same data columns that the chart shows. (A table that is missing columns does not match the chart above it.)
 - Show change from the previous value with an up or down arrow icon, not text. (A small icon reads faster than a word and sits beside the figure.)
+- Add a sparkline with historical data to stat cards. (Trends show how a number changes, not only its current value.)
 - Use a variety of chart types in data views. (A varied set of charts gives a clearer picture of the data.)

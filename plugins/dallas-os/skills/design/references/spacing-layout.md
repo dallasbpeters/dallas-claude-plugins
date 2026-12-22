@@ -17,3 +17,4 @@
 - In data grids and toolbars, put filters, search, and column controls on the left, and pagination and page actions on the right, all in one row.
 - Place cards and small widgets in a consistent multi-up grid, and fill every row so no awkward empty gap remains. Pair cards in each row with related content.
 - Use a responsive grid that fills the full width of its container with no wasted space, and collapse it to one column on mobile.
+- Lay out tool options in two columns until tablet width, then collapse to one column. (Two columns use the space well on larger screens, and one column fits smaller screens.)

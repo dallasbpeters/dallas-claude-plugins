@@ -1,5 +1,6 @@
 # Spacing and layout
 
+- Use one outer border instead of a border around every level of nested boxes. (Many nested borders look overwhelming.)
 - Never hard-code pixel numbers. Use `calc()` on the design system's size unit, with a comment giving the pixel value.
 - Condense spacing in dense UI (results bars, toolbars, panels). No loose, oversized padding.
 - Fit dashboards on one screen with no scrolling. Put the emphasis on numbers and charts, not cards and containers.

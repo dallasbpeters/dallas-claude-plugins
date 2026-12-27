@@ -87,5 +87,6 @@
 - Put per-group settings in an accordion at the top of the card, not in a modal. (Extends the on-page editing rule to grouped settings.)
 - Expand a clicked table row in place to show its details, instead of switching views with tabs. (The user keeps their place in the list while they read the details.)
 - When a user clicks a section, show that section's settings in the right sidebar. (The clicked area and its controls stay linked, so the user does not hunt for them.)
+- Do not show file system paths in the UI. (Paths add noise and users do not need them.)
 - Place elements by dragging them on the canvas, not by typing numeric positions. (Numeric position fields are slow and do not match how the canvas already works.)
 - Offer color and style controls in a right-click context menu as well as a visible toolbar. (Right-click is a quick extra path. It does not replace the visible toolbar rule.)

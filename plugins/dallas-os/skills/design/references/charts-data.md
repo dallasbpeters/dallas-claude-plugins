@@ -15,4 +15,5 @@
 - Show in the table below a chart the same data columns that the chart shows. (A table that is missing columns does not match the chart above it.)
 - Show change from the previous value with an up or down arrow icon, not text. (A small icon reads faster than a word and sits beside the figure.)
 - Add a sparkline with historical data to stat cards. (Trends show how a number changes, not only its current value.)
+- Export chart bars and graphic lines as SVG, not raster images. (Vector lines stay sharp at any size.)
 - Use a variety of chart types in data views. (A varied set of charts gives a clearer picture of the data.)

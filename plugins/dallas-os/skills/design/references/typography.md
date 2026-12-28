@@ -14,6 +14,7 @@
 - Set line-height tight and check vertical alignment, especially with custom or display fonts, so labels sit optically centered in buttons, chips, and rows.
 - Use a monospace font at weight 500 (medium) for badges, short action words, and system labels, and keep badges small and all caps.
 - Set links and eyebrow labels in the design system's UI font. (Links and eyebrows were using the wrong font.)
+- Derive every font size from one root size value with calc(). (One root value lets all text scale together.)
 - Keep font weight when converting text to vector. (Converting bold text to vector made it thinner.)
 - Match the user manual's text styles, line height, and heading weight to the brand kit. (The manual's line height and heading weight did not match the kit.)
 - Show headlines as thicker placeholder lines and body copy as thinner lines in graphic text. (Line weight shows the difference between headline and body, like real type.)

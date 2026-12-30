@@ -20,6 +20,7 @@
 - Show stage progress in a column with a color progression across its boxes. (Color steps let people read progress at a glance.)
 - Give each feature one color, and use it for the feature's icon and related UI. (A fixed color per feature helps users tell features apart at a glance.)
 - Define feature colors as design system tokens that switch for dark mode. (Tokens keep feature colors the same across the app and its themes.)
+- Render print mockups in true, color-accurate tones, not washed-out previews. (Mockups must match the real printed colors.)
 - Rotate the diverging scale's hue to color groups of chart elements. (Gives each group a distinct color from one scale.)
 - Use a darker shade of the section color for editable table columns and a lighter tint for read-only columns. (Editable cells should stand out from read-only cells within the same table.)
 - Match the sidebar background to the page background color. (The sidebar should blend into the section color scheme.)

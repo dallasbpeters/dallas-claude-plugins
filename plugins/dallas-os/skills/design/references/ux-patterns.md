@@ -89,5 +89,7 @@
 - When a user clicks a section, show that section's settings in the right sidebar. (The clicked area and its controls stay linked, so the user does not hunt for them.)
 - Do not show file system paths in the UI. (Paths add noise and users do not need them.)
 - Show a mockup of the printed piece in print flows before export. (Users need to see the real printed result before they export.)
+- Show the source and date beside each data point and news item. (Users can check where facts came from and how current they are.)
 - Place elements by dragging them on the canvas, not by typing numeric positions. (Numeric position fields are slow and do not match how the canvas already works.)
 - Offer color and style controls in a right-click context menu as well as a visible toolbar. (Right-click is a quick extra path. It does not replace the visible toolbar rule.)
+- Put new alerts in a short list on an existing view, not on a new screen. (A short list keeps the change small and avoids a new workflow.)

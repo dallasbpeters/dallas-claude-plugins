@@ -14,3 +14,4 @@
 - Avoid unclear abbreviations in column labels. Add a space or use a clear short form, such as Ord/Qty. (A label like RESPRT read oddly and did not show what the column held.)
 - Use plain words and labels a client would say. No AI-sounding phrases like 'Keep the new Answer' and no internal jargon.
 - Use short, simple words in labels, headings, and notice text (for example 'Requests', 'Changes').
+- Add a "what I can't see" line to AI summaries. (Users need to know the limits of what the AI can see.)

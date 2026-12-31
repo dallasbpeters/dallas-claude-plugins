@@ -77,3 +77,4 @@
 - Size buttons compactly to fit their context, never oversized. (Oversized buttons look out of place.)
 - Mark AI text inputs with a small sparkle icon at the bottom of the input, not with a colored border or background.
 - Color the avatar in a selected row to match the row's highlight. (The avatar repeats the selection, so the link between the row and the avatar is clear.)
+- Give buttons in the same group one shared style and keep them in one row. (Mixed button styles looked inconsistent.)

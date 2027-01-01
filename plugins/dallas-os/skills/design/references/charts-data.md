@@ -17,3 +17,4 @@
 - Add a sparkline with historical data to stat cards. (Trends show how a number changes, not only its current value.)
 - Export chart bars and graphic lines as SVG, not raster images. (Vector lines stay sharp at any size.)
 - Use a variety of chart types in data views. (A varied set of charts gives a clearer picture of the data.)
+- Make charts in AI responses exportable. (Generated charts must be usable outside the chat, not only viewed inline.)

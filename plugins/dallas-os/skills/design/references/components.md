@@ -76,5 +76,7 @@
 - Group color and font controls with the content block they style. (Related settings should sit together so users can find them.)
 - Size buttons compactly to fit their context, never oversized. (Oversized buttons look out of place.)
 - Mark AI text inputs with a small sparkle icon at the bottom of the input, not with a colored border or background.
+- Label AI action buttons with text and a sparkle icon, not a forward-arrow icon. (The sparkle icon marks the AI feature, and a forward arrow does not fit an AI action.)
+- Show the color picker in a dropdown, not as a row of color swatches. (Keeps the UI compact and holds many colors in one control.)
 - Color the avatar in a selected row to match the row's highlight. (The avatar repeats the selection, so the link between the row and the avatar is clear.)
 - Give buttons in the same group one shared style and keep them in one row. (Mixed button styles looked inconsistent.)

@@ -11,3 +11,4 @@
 - Choose icons that match what the element or state actually means or does, such as a battery icon for level states, not a generic stand-in.
 - Size icons to fit their context so no icon looks oversized. (Oversized icons look out of place and break visual balance.)
 - Use an icon, not a text character, to show a UI element. (A character used in place of an icon looks off and does not scale or recolor like an icon.)
+- Make story imagery look realistic, and do not add decorative framing brackets around it. (A realistic look suits story visuals better than framing decoration.)

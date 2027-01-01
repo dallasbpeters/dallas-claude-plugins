@@ -26,3 +26,4 @@
 - Consolidate CSS into existing stylesheets instead of adding a new one per feature. Merge duplicate rules, do not invent extra classes, leave no code comments, and run a make-it-right pass to cut code you do not need.
 - Style with the project's design system classes and naming (for example Optics BEM), and reuse standard class names across the app. Do not add one-off or overly specific classes.
 - Choose a design canvas tool that supports reusable components before you start a project. (Paper has no components, so it was hard to use.)
+- Name generated image files from their prompt and date. (Readable names show what each image is and when it was made. Long random strings do not.)

@@ -90,6 +90,8 @@
 - Do not show file system paths in the UI. (Paths add noise and users do not need them.)
 - Show a mockup of the printed piece in print flows before export. (Users need to see the real printed result before they export.)
 - Show the source and date beside each data point and news item. (Users can check where facts came from and how current they are.)
+- Let users move a frame to another board, not only copy it. (Moving keeps one item in one place and leaves no duplicates to clean up.)
 - Place elements by dragging them on the canvas, not by typing numeric positions. (Numeric position fields are slow and do not match how the canvas already works.)
 - Offer color and style controls in a right-click context menu as well as a visible toolbar. (Right-click is a quick extra path. It does not replace the visible toolbar rule.)
 - Put new alerts in a short list on an existing view, not on a new screen. (A short list keeps the change small and avoids a new workflow.)
+- Offer AI assistance across the whole app, including tables and data, not only in statement views. (AI help is needed wherever users work with data, not in one isolated area.)

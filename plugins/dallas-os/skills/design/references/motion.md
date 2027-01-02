@@ -14,5 +14,6 @@
 - Build animated entries in small groups that grow gradually, with uneven timing between steps, so they feel organic instead of flooded or evenly orchestrated.
 - Do not add a bounce to entrance animations. (Bounce on scroll-in looked wrong.)
 - Drive the color of every Rive animation from a shared color variable. (Keeps animation colors in sync with the theme across projects.)
+- Animate hand and pointer movements with smooth, human-paced easing, not jerky or fast motion. (Real human reaching is smooth and unhurried; jerky, fast motion looks fake.)
 - Animate chart width changes with a transition instead of an abrupt jump. (Abrupt resizing is jarring.)
 - Use square boxes, not circles, as the shapes in motion graphics. (Boxes fit the document and grid theme. Circles felt off.)
